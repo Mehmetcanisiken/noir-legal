@@ -1,26 +1,93 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NOIR Legal & Privacy</title>
-    <style>
-        body {
-            font-family: sans-serif;
-            padding: 20px;
-            text-align: center;
-        }
-
-        h1 {
-            color: #333;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f7fa">
+<title>Satır Reader — NOIR</title>
+<meta name="description" content="Satır Reader ile okuduğun kitapları rafına ekle, ortak kitapların olan okurlarla tanış. Destek ve gizlilik bilgilerine ulaş.">
+<style>
+*{box-sizing:border-box}
+html{font:17px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:#1d1d20;background:#f7f7fa;scroll-behavior:smooth}
+body,h1,h2,p{margin:0}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid #3871c4;outline-offset:5px}
+header{background:#ffffffdc;backdrop-filter:saturate(160%) blur(18px);border-bottom:1px solid #17172112;position:sticky;top:0;z-index:2}
+nav,footer,.features{max-width:1080px;margin:auto;padding:0 28px;display:flex;align-items:center;gap:28px}
+nav{height:64px;font-size:14px;font-weight:500}
+.logo{font-size:19px;font-weight:850;letter-spacing:.13em;margin-right:auto}
+nav a:hover,footer a:hover{text-decoration:underline}
+.pill{display:inline-flex;align-items:center;justify-content:center;padding:9px 19px;border-radius:50px;background:#1d1d20;color:white}
+.hero{text-align:center;background:linear-gradient(#fff 30%,#f8f2f5 74%,#efe7eb);padding:clamp(52px,7vw,94px) 18px 0;overflow:hidden}
+.brand{font-weight:650;letter-spacing:-.04em;font-size:clamp(22px,3vw,30px)}
+h1{font-size:clamp(44px,7.25vw,92px);line-height:1.03;letter-spacing:-.062em;margin:18px auto 23px;font-weight:740}
+h1 span{color:#913652;background:linear-gradient(105deg,#66213c,#b24061 55%,#a86542);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.intro{max-width:540px;margin:auto;color:#626269;font-size:clamp(18px,2vw,22px);line-height:1.42;letter-spacing:-.022em;text-wrap:balance}
+.cta{margin:26px auto 0;background:#8d304e;padding:13px 25px;font-size:16px;gap:10px;transition:background .2s}
+.cta:hover{background:#70223c}
+.art{width:min(820px,112%);position:relative;left:50%;transform:translateX(-50%);display:block;margin:30px 0 0}
+.features{scroll-margin-top:72px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-block:60px}
+article{padding:32px 28px;border-radius:28px;background:white;height:100%}
+article svg{width:34px;height:34px;stroke:#913652;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+h2{font-size:24px;letter-spacing:-.045em;margin:17px 0 8px}
+article p{color:#626269;font-size:16px}
+footer{border-top:1px solid #dadade;padding-block:25px 44px;flex-wrap:wrap;font-size:13px;gap:16px;color:#595960}
+footer b{margin-right:auto}
+@media(max-width:760px){nav,footer,.features{padding-inline:18px;gap:14px}.features{grid-template-columns:1fr;padding-block:28px}article{padding:24px}nav{height:58px;font-size:13px}.logo{font-size:16px}.pill{padding:9px 15px}.cta{padding:12px 22px}footer b{width:100%}.art{width:124%;margin-top:35px}}
+@media(max-width:390px){nav a:nth-child(2){display:none}h1{font-size:39px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-
 <body>
-    <h1>NOIR Legal Center</h1>
-    <p>Loading...</p>
-</body>
-
-</html>
+<header><nav aria-label="Ana menü"><a class="logo" href="/">NOIR</a><a href="#satir">Satır Reader</a><a href="/privacy">Gizlilik</a><a class="pill" href="/support">Destek</a></nav></header>
+<main>
+<section class="hero">
+<p class="brand">Satır Reader</p>
+<h1>Aynı kitap.<br><span>İki farklı hikâye.</span></h1>
+<p class="intro">Okuduğun kitapları rafına ekle. Aynı sayfalarda iz bırakan insanlarla tanış.</p>
+<a class="cta pill" href="#satir">Satır’ı keşfet <span aria-hidden="true">↓</span></a>
+<svg class="art" viewBox="0 0 840 365" role="img" aria-label="Açık bir kitabın sayfalarında birbirine bakan güneş ve hilal">
+<defs>
+<linearGradient id="paper"><stop stop-color="#dac6be"/><stop offset=".07" stop-color="#fffcf3"/><stop offset=".52" stop-color="#fffefa"/><stop offset=".87" stop-color="#f6eee5"/><stop offset="1" stop-color="#c7aaa2"/></linearGradient>
+<linearGradient id="cloth" x2=".1" y2="1"><stop stop-color="#be5b71"/><stop offset="1" stop-color="#571830"/></linearGradient>
+<radialGradient id="sky"><stop stop-color="#eaa099"/><stop offset="1" stop-color="#973350"/></radialGradient>
+<radialGradient id="shadow"><stop stop-color="#471126" stop-opacity=".32"/><stop offset="1" stop-color="#471126" stop-opacity="0"/></radialGradient>
+<clipPath id="disk"><circle cx="0" cy="0" r="88"/></clipPath>
+<g id="page">
+<path d="M420 98 Q313 22 110 83 L38 312 Q35 328 51 324 Q236 273 394 333 Q408 346 420 343" fill="url(#cloth)"/>
+<path d="M420 99 Q290 36 117 87 L57 313 Q270 260 420 330" fill="#c2a393"/>
+<path d="M420 97 Q290 35 120 80 L61 307 Q260 253 420 326" fill="#f3dfca"/>
+<path d="M420 96 Q294 27 126 76 L69 300 Q265 242 420 321" fill="#d6b9a5"/>
+<path d="M420 94 C362 47 257 19 137 62 L79 294 Q268 222 420 318Z" fill="url(#paper)"/>
+<path d="M103 270 Q241 223 388 279M144 74 Q259 36 391 92" stroke="#c7a267" stroke-width="1" fill="none"/>
+</g>
+<path id="spark" d="M0 -12 Q1 0 10 0 Q1 0 0 12 Q-1 0 -10 0 Q-1 0 0 -12" fill="#c59355"/>
+</defs>
+<ellipse cx="420" cy="308" rx="420" ry="54" fill="url(#shadow)"/>
+<use href="#page"/><use href="#page" transform="translate(840) scale(-1 1)"/>
+<path d="M420 94V319" stroke="#a88b80" fill="none"/>
+<g transform="translate(260 159) skewX(-10) scale(1 .87)" clip-path="url(#disk)">
+<circle r="88" fill="url(#sky)"/><circle cy="-12" r="40" fill="#ffdc99"/>
+<path d="M-100 8Q-40 -11 16 20T100 6V100H-100" fill="#ae4057"/>
+<path d="M-100 28C-20 62 0 0 100 30V100H-100" fill="#70223e"/>
+<path d="M-100 60Q-29 19 10 51T100 40V100H-100" fill="#44192f"/>
+</g>
+<g transform="translate(580 159) skewX(10) scale(1 .87)" clip-path="url(#disk)">
+<circle r="88" fill="#192c45"/><path d="M4 -61A43 43 0 1 0 40 2A47 47 0 0 1 4 -61" fill="#ffe2aa"/>
+<use href="#spark" x="-48" y="-29"/><use href="#spark" x="49" y="-33"/>
+<path d="M-100 20Q-40 -6 10 20T100 0V100H-100" fill="#527682"/>
+<path d="M-100 18Q-31 62 13 32T100 28V100H-100" fill="#304c65"/>
+<path d="M-100 50Q-25 23 9 51T100 41V100H-100" fill="#122338"/>
+</g>
+<path d="M381 297L376 356L394 343L408 362L408 309Z" fill="#922947"/>
+<use href="#spark" x="420" y="36"/><use href="#spark" transform="translate(376 20) scale(.58)"/><use href="#spark" transform="translate(464 17) scale(.6)"/>
+</svg>
+</section>
+<section id="satir" class="features" aria-label="Satır nasıl çalışır?">
+<article><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 5h6v18H3zm7-2h5v20h-5zm7 4 5-1 4 16-5 1zM4 18h4"/></svg><h2>Rafını oluştur.</h2><p>Bitirdiğin kitapları kaydet, şu an okuduklarını ekle. Kendine saklamak istediklerini gizli tut.</p></article>
+<article><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 24C-9 10 6 0 14 9c8-9 23 1 0 15Z"/></svg><h2>Ortak kitapları bul.</h2><p>Keşfet’te sevdiğin türlere göz at. Başka okurlarla hangi kitaplarda buluştuğunu gör.</p></article>
+<article><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3a11 10 0 1 1-5 19l-6 2 2-6A11 10 0 0 1 14 3ZM9 11h10M9 15h6"/></svg><h2>İlk sözü sen söyle.</h2><p>Eşleştiğinde sohbeti ortak bir kitaptan başlat. Senin aklında hangi sahne kaldı?</p></article>
+</section>
+</main>
+<footer><b>NOIR · Satır Reader</b><a href="/support">Destek</a><a href="/privacy">Gizlilik</a><a href="/terms">Kullanım koşulları</a><a href="/kvkk">KVKK</a><a href="/cookies">Çerezler</a></footer>
+</body></html>
