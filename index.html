@@ -6,11 +6,13 @@
 <meta name="description" content="Okuduklarını rafına ekle, ortak kitapların olan okurlarla tanış.">
 <title>Satır Reader · NOIR</title>
 <script src="/theme.js"></script>
-<link rel="stylesheet" href="/style.css?v=2">
+<link rel="stylesheet" href="/style.css?v=3">
+<link rel="icon" type="image/png" sizes="180x180" href="/satir.png">
+<link rel="apple-touch-icon" href="/satir.png">
 </head>
 <body>
 <header><div class="wrap bar">
-<a class="logo" href="/" aria-label="NOIR ana sayfa"><svg aria-hidden="true" viewBox="0 0 32 32" fill="currentColor"><path d="M1 9q8-2 14 3v17Q9 25 1 26Zm30 0q-8-2-14 3v17q6-4 14-3ZM16 0q1 5 6 5-5 1-6 6-1-5-6-6 5 0 6-5"/></svg>NOIR</a>
+<a class="logo" href="/" aria-label="NOIR ana sayfa"><img src="/satir.png" width="36" height="36" alt="">NOIR</a>
 <nav aria-label="Ana menü"><a href="/support">Destek</a><a href="/privacy">Gizlilik</a><a href="/kvkk">KVKK</a><a href="/terms">Koşullar</a><a href="/cookies">Çerezler</a></nav>
 <button id="theme" hidden aria-label="Temayı değiştir"><svg aria-hidden="true" viewBox="0 0 24 24"><path class="moon" d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button>
 </div></header>
@@ -24,38 +26,38 @@
 <a class="cta pill" href="#satir">Satır’ı keşfet <span aria-hidden="true">↓</span></a>
 <svg class="art" viewBox="0 0 840 365" role="img" aria-label="Açık bir kitabın sayfalarında birbirine bakan güneş ve hilal">
 <defs>
-<linearGradient id="paper"><stop stop-color="#dac6be"/><stop offset=".07" stop-color="#fffcf3"/><stop offset=".52" stop-color="#fffefa"/><stop offset=".87" stop-color="#f6eee5"/><stop offset="1" stop-color="#c7aaa2"/></linearGradient>
-<linearGradient id="cloth" x2=".1" y2="1"><stop stop-color="#be5b71"/><stop offset="1" stop-color="#571830"/></linearGradient>
-<radialGradient id="sky"><stop stop-color="#eaa099"/><stop offset="1" stop-color="#973350"/></radialGradient>
-<radialGradient id="shadow"><stop stop-color="#471126" stop-opacity=".32"/><stop offset="1" stop-color="#471126" stop-opacity="0"/></radialGradient>
+<linearGradient id="paper"><stop stop-color="#becae3"/><stop offset=".07" stop-color="#f7f8ff"/><stop offset=".52" stop-color="#ffffff"/><stop offset=".87" stop-color="#e3e6fc"/><stop offset="1" stop-color="#a7b0d2"/></linearGradient>
+<linearGradient id="cloth" x2=".1" y2="1"><stop stop-color="#42c0c6"/><stop offset="1" stop-color="#5346a4"/></linearGradient>
+<radialGradient id="sky"><stop stop-color="#95e7ea"/><stop offset="1" stop-color="#3ca4b4"/></radialGradient>
+<radialGradient id="shadow"><stop stop-color="#181c43" stop-opacity=".32"/><stop offset="1" stop-color="#181c43" stop-opacity="0"/></radialGradient>
 <clipPath id="disk"><circle cx="0" cy="0" r="88"/></clipPath>
 <g id="page">
 <path d="M420 98 Q313 22 110 83 L38 312 Q35 328 51 324 Q236 273 394 333 Q408 346 420 343" fill="url(#cloth)"/>
-<path d="M420 99 Q290 36 117 87 L57 313 Q270 260 420 330" fill="#c2a393"/>
-<path d="M420 97 Q290 35 120 80 L61 307 Q260 253 420 326" fill="#f3dfca"/>
-<path d="M420 96 Q294 27 126 76 L69 300 Q265 242 420 321" fill="#d6b9a5"/>
+<path d="M420 99 Q290 36 117 87 L57 313 Q270 260 420 330" fill="#94a0c4"/>
+<path d="M420 97 Q290 35 120 80 L61 307 Q260 253 420 326" fill="#edf2ff"/>
+<path d="M420 96 Q294 27 126 76 L69 300 Q265 242 420 321" fill="#b8c1d7"/>
 <path d="M420 94 C362 47 257 19 137 62 L79 294 Q268 222 420 318Z" fill="url(#paper)"/>
-<path d="M103 270 Q241 223 388 279M144 74 Q259 36 391 92" stroke="#c7a267" stroke-width="1" fill="none"/>
+<path d="M103 270 Q241 223 388 279M144 74 Q259 36 391 92" stroke="#8d88cb" stroke-width="1" fill="none"/>
 </g>
-<path id="spark" d="M0 -12 Q1 0 10 0 Q1 0 0 12 Q-1 0 -10 0 Q-1 0 0 -12" fill="#c59355"/>
+<path id="spark" d="M0 -12 Q1 0 10 0 Q1 0 0 12 Q-1 0 -10 0 Q-1 0 0 -12" fill="#7e6dee"/>
 </defs>
 <ellipse cx="420" cy="308" rx="420" ry="54" fill="url(#shadow)"/>
 <use href="#page"/><use href="#page" transform="translate(840) scale(-1 1)"/>
-<path d="M420 94V319" stroke="#a88b80" fill="none"/>
+<path d="M420 94V319" stroke="#8490be" fill="none"/>
 <g transform="translate(260 159) skewX(-10) scale(1 .87)" clip-path="url(#disk)">
-<circle r="88" fill="url(#sky)"/><circle cy="-12" r="40" fill="#ffdc99"/>
-<path d="M-100 8Q-40 -11 16 20T100 6V100H-100" fill="#ae4057"/>
-<path d="M-100 28C-20 62 0 0 100 30V100H-100" fill="#70223e"/>
-<path d="M-100 60Q-29 19 10 51T100 40V100H-100" fill="#44192f"/>
+<circle r="88" fill="url(#sky)"/><circle cy="-12" r="40" fill="#f7f8ff"/>
+<path d="M-100 8Q-40 -11 16 20T100 6V100H-100" fill="#437ba4"/>
+<path d="M-100 28C-20 62 0 0 100 30V100H-100" fill="#334977"/>
+<path d="M-100 60Q-29 19 10 51T100 40V100H-100" fill="#1b2231"/>
 </g>
 <g transform="translate(580 159) skewX(10) scale(1 .87)" clip-path="url(#disk)">
-<circle r="88" fill="#192c45"/><path d="M4 -61A43 43 0 1 0 40 2A47 47 0 0 1 4 -61" fill="#ffe2aa"/>
+<circle r="88" fill="#252e46"/><path d="M4 -61A43 43 0 1 0 40 2A47 47 0 0 1 4 -61" fill="#c5c4ff"/>
 <use href="#spark" x="-48" y="-29"/><use href="#spark" x="49" y="-33"/>
-<path d="M-100 20Q-40 -6 10 20T100 0V100H-100" fill="#527682"/>
-<path d="M-100 18Q-31 62 13 32T100 28V100H-100" fill="#304c65"/>
-<path d="M-100 50Q-25 23 9 51T100 41V100H-100" fill="#122338"/>
+<path d="M-100 20Q-40 -6 10 20T100 0V100H-100" fill="#7e6dee"/>
+<path d="M-100 18Q-31 62 13 32T100 28V100H-100" fill="#5346a4"/>
+<path d="M-100 50Q-25 23 9 51T100 41V100H-100" fill="#292652"/>
 </g>
-<path d="M381 297L376 356L394 343L408 362L408 309Z" fill="#922947"/>
+<path d="M381 297L376 356L394 343L408 362L408 309Z" fill="#ea486c"/>
 <use href="#spark" x="420" y="36"/><use href="#spark" transform="translate(376 20) scale(.58)"/><use href="#spark" transform="translate(464 17) scale(.6)"/>
 </svg>
 </section>
