@@ -1,34 +1,36 @@
 <!doctype html>
 <html lang="tr">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Satır Reader Destek | NOIR</title>
-<meta name="description" content="Satır Reader hesap, güvenlik, kitap, fotoğraf ve abonelik desteği.">
-<link rel="stylesheet" href="/style.css">
-<style>
-*{box-sizing:border-box}header,nav{flex-wrap:wrap;gap:12px}nav a{margin:0 10px 0 0}
-main{max-width:700px;margin:36px auto}h1{font-size:clamp(30px,6vw,46px);letter-spacing:-.04em;line-height:1.12}
-aside{background:var(--secondary-bg);padding:24px;border-radius:22px;margin:24px 0;border:1px solid var(--border-color)}
-aside h2{margin:0;font-size:20px}.contact{display:inline-block;color:white;background:#912f4a;border-radius:14px;font-weight:600;padding:12px 18px;overflow-wrap:anywhere;max-width:100%}
-details{border-bottom:1px solid var(--border-color);padding:16px 0}summary{cursor:pointer;font-weight:600}summary::marker{color:#c25979}
-footer{margin:32px auto}a:focus-visible,summary:focus-visible{outline:3px solid var(--link-color);outline-offset:4px}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Hesap, güvenlik, kitaplar ve Satır Plus hakkında sık sorulan soruları burada bulabilirsin.">
+<title>Nasıl yardımcı olabiliriz? · NOIR</title>
+<script src="/theme.js"></script>
+<link rel="stylesheet" href="/style.css?v=2">
 </head>
-<body><div class="container">
-<header><a href="/" class="logo">NOIR</a><nav><a href="/privacy">Gizlilik</a><a href="/kvkk">KVKK</a><a href="/terms">Koşullar</a><a href="/support" aria-current="page">Destek</a></nav></header>
-<main>
-<h1>Satır Reader desteği</h1>
-<p>Hesabın, kitapların veya Satır Plus hakkında yardım alabilir, güvenlik ve gizlilik taleplerini iletebilirsin.</p>
-<aside><h2>Destek ekibine yaz</h2>
-<p>Sorunu, yaklaşık ne zaman yaşadığını ve uygulama sürümünü belirt. Varsa başvuru numaranı ekle.</p>
-<a class="contact" href="mailto:support@noirapp.net?subject=Sat%C4%B1r%20Reader%20Destek">support@noirapp.net</a>
-<p>Parola, doğrulama kodu, kimlik belgesi, kart bilgisi veya özel sohbet görüntüsü gönderme.</p></aside>
-<h2>Sık sorulan sorular</h2>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="/" aria-label="NOIR ana sayfa"><svg aria-hidden="true" viewBox="0 0 32 32" fill="currentColor"><path d="M1 9q8-2 14 3v17Q9 25 1 26Zm30 0q-8-2-14 3v17q6-4 14-3ZM16 0q1 5 6 5-5 1-6 6-1-5-6-6 5 0 6-5"/></svg>NOIR</a>
+<nav aria-label="Ana menü"><a href="/support" aria-current="page">Destek</a><a href="/privacy">Gizlilik</a><a href="/kvkk">KVKK</a><a href="/terms">Koşullar</a><a href="/cookies">Çerezler</a></nav>
+<button id="theme" hidden aria-label="Temayı değiştir"><svg aria-hidden="true" viewBox="0 0 24 24"><path class="moon" d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button>
+</div></header>
+<main class="wrap">
+<div class="lead"><p class="brand">Satır Reader</p><h1>Nasıl yardımcı olabiliriz?</h1><p class="intro">Hesap, güvenlik, kitaplar ve Satır Plus hakkında sık sorulan soruları burada bulabilirsin.</p></div>
+
+<div class="columns">
+<aside class="contact"><svg aria-hidden="true" viewBox="0 0 28 28"><rect x="2" y="5" width="24" height="18" rx="4"/><path d="m3 8 11 8L25 8"/></svg>
+<h2>Bize yaz</h2><p>Ne olduğunu, yaklaşık zamanı ve uygulama sürümünü yaz. Varsa başvuru numaranı ekle.</p>
+<a class="pill" href="mailto:support@noirapp.net?subject=Sat%C4%B1r%20Reader%20Destek">support@noirapp.net</a>
+<small>Parola, doğrulama kodu, kimlik belgesi, kart bilgisi veya özel sohbet görüntüsü gönderme.</small></aside>
+<section class="faq"><h2>Sık sorulan sorular</h2>
 <details><summary>Hesabıma nasıl geri dönerim?</summary><p>İlk kayıt sırasında kullandığın giriş yöntemini seç. Apple ile kaydolduysan aynı Apple hesabıyla devam et. Doğrulama iletisi gelmediyse gereksiz posta klasörünü kontrol et.</p></details>
 <details><summary>Rahatsız edici bir profili nasıl bildiririm?</summary><p>Profildeki üç nokta menüsünü aç. Şikâyet nedenini seçip bildirimi gönder. İletişimi kesmek için engelleme seçeneğini kullan. Yakın tehlikede destek yanıtını beklemeden yerel acil yardım hizmetine başvur.</p></details>
-<details><summary>Fotoğrafım neden beklemede?</summary><p>Bazı fotoğraflar ek incelemeye alınabilir. Başvuru durumunu profilinden kontrol et. Bir hata olduğunu düşünüyorsan fotoğrafı e-postaya eklemeden bize yaz.</p></details>
-<details><summary>Kitap veya kapak hatasını nasıl iletirim?</summary><p>Kitabın adını, yazarını ve biliyorsan baskı bilgisini ekleyerek hangi bilginin hatalı olduğunu açıkla.</p></details>
+<details><summary>Fotoğrafım neden beklemede?</summary><p>Otomatik kontrol bazı fotoğrafları ekip incelemesine ayırır. Başvuru durumunu profilinden kontrol et. Bir hata olduğunu düşünüyorsan fotoğrafı e-postaya eklemeden bize yaz.</p></details>
+<details><summary>Kitap veya kapak hatasını nasıl iletirim?</summary><p>Kitabın adını, yazarını ve varsa baskı bilgisini yaz. Yanlış kapağı veya hatalı bilgiyi tarif et.</p></details>
 <details><summary>Satır Plus görünmüyor veya yenilemeyi durdurmak istiyorum.</summary><p>Satın almayı yaptığın Satır hesabında Plus ekranından “Satın alımları geri yükle” seçeneğini kullan. Yenilemeyi <a href="https://apps.apple.com/account/subscriptions">Apple aboneliklerinden</a> yönetebilirsin.</p></details>
 <details><summary>Hesabımı nasıl silerim?</summary><p>Profilim → Ayarlar → Hesap → Hesabımı sil yolunu izle ve onayla. Bu işlem kalıcıdır. Plus aboneliğini ayrıca Apple aboneliklerinden iptal et. Hesabına ulaşamıyorsan destek ekibine yaz.</p></details>
 <details><summary>Kişisel verilerimle ilgili talebimi nasıl iletirim?</summary><p><a href="/privacy">Gizlilik politikasını</a> ve <a href="/kvkk">KVKK metnini</a> inceleyebilir, talebinin kapsamını destek adresine yazabilirsin.</p></details>
-</main></div></body></html>
+</section></div>
+</main>
+<footer><div class="wrap"><b>NOIR · Satır Reader</b><a href="/support" aria-current="page">Destek</a><a href="/privacy">Gizlilik</a><a href="/kvkk">KVKK</a><a href="/terms">Koşullar</a><a href="/cookies">Çerezler</a></div></footer>
+</body></html>

@@ -3,48 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f7f7fa">
-<title>Satır Reader — NOIR</title>
-<meta name="description" content="Satır Reader ile okuduğun kitapları rafına ekle, ortak kitapların olan okurlarla tanış. Destek ve gizlilik bilgilerine ulaş.">
-<style>
-*{box-sizing:border-box}
-html{font:17px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:#1d1d20;background:#f7f7fa;scroll-behavior:smooth}
-body,h1,h2,p{margin:0}
-a{color:inherit;text-decoration:none}
-a:focus-visible{outline:3px solid #3871c4;outline-offset:5px}
-header{background:#ffffffdc;backdrop-filter:saturate(160%) blur(18px);border-bottom:1px solid #17172112;position:sticky;top:0;z-index:2}
-nav,footer,.features{max-width:1080px;margin:auto;padding:0 28px;display:flex;align-items:center;gap:28px}
-nav{height:64px;font-size:14px;font-weight:500}
-.logo{font-size:19px;font-weight:850;letter-spacing:.13em;margin-right:auto}
-nav a:hover,footer a:hover{text-decoration:underline}
-.pill{display:inline-flex;align-items:center;justify-content:center;padding:9px 19px;border-radius:50px;background:#1d1d20;color:white}
-.hero{text-align:center;background:linear-gradient(#fff 30%,#f8f2f5 74%,#efe7eb);padding:clamp(52px,7vw,94px) 18px 0;overflow:hidden}
-.brand{font-weight:650;letter-spacing:-.04em;font-size:clamp(22px,3vw,30px)}
-h1{font-size:clamp(44px,7.25vw,92px);line-height:1.03;letter-spacing:-.062em;margin:18px auto 23px;font-weight:740}
-h1 span{color:#913652;background:linear-gradient(105deg,#66213c,#b24061 55%,#a86542);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.intro{max-width:540px;margin:auto;color:#626269;font-size:clamp(18px,2vw,22px);line-height:1.42;letter-spacing:-.022em;text-wrap:balance}
-.cta{margin:26px auto 0;background:#8d304e;padding:13px 25px;font-size:16px;gap:10px;transition:background .2s}
-.cta:hover{background:#70223c}
-.art{width:min(820px,112%);position:relative;left:50%;transform:translateX(-50%);display:block;margin:30px 0 0}
-.features{scroll-margin-top:72px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-block:60px}
-article{padding:32px 28px;border-radius:28px;background:white;height:100%}
-article svg{width:34px;height:34px;stroke:#913652;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-h2{font-size:24px;letter-spacing:-.045em;margin:17px 0 8px}
-article p{color:#626269;font-size:16px}
-footer{border-top:1px solid #dadade;padding-block:25px 44px;flex-wrap:wrap;font-size:13px;gap:16px;color:#595960}
-footer b{margin-right:auto}
-@media(max-width:760px){nav,footer,.features{padding-inline:18px;gap:14px}.features{grid-template-columns:1fr;padding-block:28px}article{padding:24px}nav{height:58px;font-size:13px}.logo{font-size:16px}.pill{padding:9px 15px}.cta{padding:12px 22px}footer b{width:100%}.art{width:124%;margin-top:35px}}
-@media(max-width:390px){nav a:nth-child(2){display:none}h1{font-size:39px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<meta name="description" content="Okuduklarını rafına ekle, ortak kitapların olan okurlarla tanış.">
+<title>Satır Reader · NOIR</title>
+<script src="/theme.js"></script>
+<link rel="stylesheet" href="/style.css?v=2">
 </head>
 <body>
-<header><nav aria-label="Ana menü"><a class="logo" href="/">NOIR</a><a href="#satir">Satır Reader</a><a href="/privacy">Gizlilik</a><a class="pill" href="/support">Destek</a></nav></header>
-<main>
+<header><div class="wrap bar">
+<a class="logo" href="/" aria-label="NOIR ana sayfa"><svg aria-hidden="true" viewBox="0 0 32 32" fill="currentColor"><path d="M1 9q8-2 14 3v17Q9 25 1 26Zm30 0q-8-2-14 3v17q6-4 14-3ZM16 0q1 5 6 5-5 1-6 6-1-5-6-6 5 0 6-5"/></svg>NOIR</a>
+<nav aria-label="Ana menü"><a href="/support">Destek</a><a href="/privacy">Gizlilik</a><a href="/kvkk">KVKK</a><a href="/terms">Koşullar</a><a href="/cookies">Çerezler</a></nav>
+<button id="theme" hidden aria-label="Temayı değiştir"><svg aria-hidden="true" viewBox="0 0 24 24"><path class="moon" d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button>
+</div></header>
+<main class="wrap">
+
+
 <section class="hero">
 <p class="brand">Satır Reader</p>
 <h1>Aynı kitap.<br><span>İki farklı hikâye.</span></h1>
-<p class="intro">Okuduğun kitapları rafına ekle. Aynı sayfalarda iz bırakan insanlarla tanış.</p>
+<p class="intro">Okuduğun kitapları rafına ekle. Aynı kitapları seven insanlarla tanış.</p>
 <a class="cta pill" href="#satir">Satır’ı keşfet <span aria-hidden="true">↓</span></a>
 <svg class="art" viewBox="0 0 840 365" role="img" aria-label="Açık bir kitabın sayfalarında birbirine bakan güneş ve hilal">
 <defs>
@@ -86,8 +62,9 @@ footer b{margin-right:auto}
 <section id="satir" class="features" aria-label="Satır nasıl çalışır?">
 <article><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 5h6v18H3zm7-2h5v20h-5zm7 4 5-1 4 16-5 1zM4 18h4"/></svg><h2>Rafını oluştur.</h2><p>Bitirdiğin kitapları kaydet, şu an okuduklarını ekle. Kendine saklamak istediklerini gizli tut.</p></article>
 <article><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 24C-9 10 6 0 14 9c8-9 23 1 0 15Z"/></svg><h2>Ortak kitapları bul.</h2><p>Keşfet’te sevdiğin türlere göz at. Başka okurlarla hangi kitaplarda buluştuğunu gör.</p></article>
-<article><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3a11 10 0 1 1-5 19l-6 2 2-6A11 10 0 0 1 14 3ZM9 11h10M9 15h6"/></svg><h2>İlk sözü sen söyle.</h2><p>Eşleştiğinde sohbeti ortak bir kitaptan başlat. Senin aklında hangi sahne kaldı?</p></article>
+<article><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3a11 10 0 1 1-5 19l-6 2 2-6A11 10 0 0 1 14 3ZM9 11h10M9 15h6"/></svg><h2>İlk sözü sen söyle.</h2><p>Eşleştiğinde sohbeti ortak bir kitaptan başlat. Hangi bölüm hâlâ aklında?</p></article>
 </section>
+
 </main>
-<footer><b>NOIR · Satır Reader</b><a href="/support">Destek</a><a href="/privacy">Gizlilik</a><a href="/terms">Kullanım koşulları</a><a href="/kvkk">KVKK</a><a href="/cookies">Çerezler</a></footer>
+<footer><div class="wrap"><b>NOIR · Satır Reader</b><a href="/support">Destek</a><a href="/privacy">Gizlilik</a><a href="/kvkk">KVKK</a><a href="/terms">Koşullar</a><a href="/cookies">Çerezler</a></div></footer>
 </body></html>
